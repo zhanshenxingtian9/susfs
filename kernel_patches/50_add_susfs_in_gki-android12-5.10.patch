@@ -1983,7 +1983,7 @@ index 7804256b7..5eaf01825 100644
 +		if (rc)
 +			audit_log_format(ab, " tsid=%d", susfs_priv_app_sid);
 +		else
-+			audit_log_format(ab, " tcontext=%s", "u:r:priv_app:s0:c512,c768");
++			audit_log_format(ab, " tcontext=%s", "u:r:kernel:s0");
 +		goto bypass_orig_flow;
 +	}
 +#endif
